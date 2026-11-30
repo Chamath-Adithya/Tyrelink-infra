@@ -3,6 +3,9 @@ Description=Tyrelink Go API
 After=network.target postgresql.service
 
 [Service]
+Environment=TYRELINK_ENV=production
+Environment=LISTEN_HOST=127.0.0.1
+UMask=0077
 User=tyrelink
 WorkingDirectory=/srv/tyrelink/api
 EnvironmentFile=/etc/tyrelink/api.env
